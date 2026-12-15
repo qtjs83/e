@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="service_description">Ferme automatiquement Spotlight et les Stories des inconnus dans Snapchat. Les Stories de tes amis restent visibles. Aucune donnée n\'est collectée ni envoyée.</string>
+</resources>
